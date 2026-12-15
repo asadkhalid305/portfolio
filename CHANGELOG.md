@@ -23,7 +23,7 @@ and this project adheres to
 
 ### Dependencies
 
-- Updated Next.js to 16.3.4 and Sharp to 0.35.4
+- Updated Next.js to 16.5.1, with Sharp 0.35.6 and PostCSS 8.5.23 in the lockfile
 - Updated locked versions of brace-expansion, cross-spawn, DOMPurify, js-yaml,
   and Undici
 
