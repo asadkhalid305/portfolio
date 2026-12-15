@@ -8,6 +8,25 @@ and this project adheres to
 
 ## [Unreleased]
 
+## [1.14.0] - 2026-12-15
+
+### Added
+
+- React Day Berlin and AI Coding Summit recap covering a live panel in Berlin,
+  a live online panel, and a prerecorded online talk
+
+### Changed
+
+- Updated the Chrome AI and WebMCP project with practical examples, focused API
+  playgrounds, and the React Day Berlin slides
+- Updated the portfolio chatbot's conference and Chrome AI project content
+
+### Dependencies
+
+- Updated Next.js to 16.3.4 and Sharp to 0.35.4
+- Updated locked versions of brace-expansion, cross-spawn, DOMPurify, js-yaml,
+  and Undici
+
 ## [1.13.0] - 2026-09-04
 
 ### Added
