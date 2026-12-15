@@ -1,6 +1,6 @@
 ---
 title: "Chrome AI and WebMCP Playground"
-description: "A teaching-first, local-first React playground for exploring seven Chrome Built-in AI APIs and visual WebMCP tools through runnable lessons, documentation, and DevTools workflows."
+description: "Explore seven Chrome Built-in AI APIs and two WebMCP tool patterns through practical React examples, focused API playgrounds, and setup guides."
 date: "2026-08-01"
 image:
   src: "/images/chrome-ai-webmcp-playground.webp"
@@ -8,23 +8,29 @@ image:
   layout: "square"
 badges: ["Open Source", "Chrome AI", "WebMCP"]
 links:
-  - name: "Try the Playground"
+  - name: "Explore Practical Examples"
     url: "https://chromeai.asadullahkhalid.com/"
+  - name: "Open the API Playground"
+    url: "https://chromeai.asadullahkhalid.com/#playground/translator"
   - name: "View on GitHub"
     url: "https://github.com/asadkhalid305/chrome-ai"
-  - name: "View Talk Slides"
+  - name: "View React Day Berlin Slides"
+    url: "https://slides.asadullahkhalid.com/talks/react-day-berlin-chrome-ai-webmcp/index.html#/"
+  - name: "View Code with Ahsan Slides"
     url: "https://slides.asadullahkhalid.com/talks/building-local-first-ai-experiences/index.html#/"
 ---
 
 **A practical place to understand what Chrome AI and WebMCP actually look like in a frontend application.**
 
-I built the Chrome AI and WebMCP Playground as the hands-on teaching surface for my talk, *Building Local-First AI Experiences with Chrome Built-in AI*. Rather than presenting the APIs in isolation, the project gives each capability a visible, runnable lesson and explains the setup, availability, and constraints developers need to account for.
+I built the Chrome AI and WebMCP Playground for my August talk, *Building Local-First AI Experiences with Chrome Built-in AI*. For [React Day Berlin 2026](/contribution/events/react-day-berlin-ai-coding-summit-2026), I added practical examples that show how the same APIs fit into everyday interfaces.
 
 The Playground is deliberately local-first. It uses Chrome's native browser APIs where they are supported, with no application-owned AI backend, API key, cloud-model integration, or local model server.
 
-## Seven Chrome Built-in AI Lessons
+## Practical Examples and API Playground
 
-Each lesson mounts independently, so developers can focus on one capability at a time:
+The site opens in the **Practical example** view. You can translate selected text in an article, catch up on a discussion with a summary, or compare products using the information on the page. The **API playground** switch opens a focused lesson for the same capability. Each view has a shareable link.
+
+The seven Chrome Built-in AI lessons cover:
 
 - **Translator**
 - **Language Detector**
@@ -36,7 +42,7 @@ The interface makes important states visible: whether an API is available, wheth
 
 ## WebMCP as a Visual, Agent-Facing Interface
 
-The separate WebMCP track demonstrates both **declarative** and **imperative** website tools. It is not another model API: it is a way for a website to expose structured actions to browser agents.
+The WebMCP track shows how a website can expose structured actions to browser agents. A repair request form demonstrates **declarative** tools in HTML, and a packing checklist demonstrates **imperative** tools registered in JavaScript.
 
 The examples make those tools visible in the UI and can be inspected and called through Chrome DevTools’ **Application → WebMCP** panel, including their status and logs. The documentation also covers the additional environment, permissions, and experimental constraints around WebMCP.
 
