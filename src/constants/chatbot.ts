@@ -88,9 +88,10 @@ Actively building independent SaaS products for end-to-end product learning. Han
   - Privacy and Architecture: No account, database, AI backend, local model server, or API key is required. The core application uses static JSON data and remains useful without the optional AI tools.
   - Live Application: https://langcompass.asadullahkhalid.com/
   - GitHub: https://github.com/asadkhalid305/langcompass
-- **Chrome AI and WebMCP Playground**: A teaching-first, local-first React playground built for exploring Chrome Built-in AI and WebMCP through runnable lessons, visual demos, and setup documentation.
+- **Chrome AI and WebMCP Playground**: A local-first React learning project for exploring Chrome Built-in AI and WebMCP. It opens on a practical example and lets visitors switch to the API playground for the same capability. Both views have shareable links.
   - Chrome Built-in AI: Seven independently runnable lessons for Translator, Language Detector, Summarizer, Prompt/LanguageModel, plus the experimental Writer, Rewriter, and Proofreader APIs. The UI shows availability, model preparation or download, running, cancellation, success, and error states.
-  - WebMCP: Separate declarative and imperative tool demos show how websites can expose structured, browser-visible actions to agents. The tools can be inspected and called through Chrome DevTools’ Application → WebMCP panel, including status and logs.
+  - Practical examples include article translation, discussion catch-up, and product comparison.
+  - WebMCP: A repair request form demonstrates declarative tools, and a packing checklist demonstrates imperative tools. The tools can be inspected and called through Chrome DevTools’ Application → WebMCP panel, including status and logs.
   - Constraints: Availability depends on browser version, device, model preparation, permissions, and experimental programs. WebMCP is separate from on-device inference and is not a production default.
   - Architecture: Vite, React, TypeScript, Tailwind CSS, Vitest, and Testing Library. There is no application-owned AI backend, API key, cloud-model integration, or local model server.
   - Live Application: https://chromeai.asadullahkhalid.com/
@@ -142,6 +143,12 @@ Links: https://www.linkedin.com/feed/update/urn:li:share:7476320400415813632/ | 
 **Code with Ahsan – Building Local-First AI Experiences with Chrome Built-in AI** (August 2026)
 Delivered a live online talk using the Chrome AI and WebMCP Playground to demonstrate seven Chrome Built-in AI APIs, visual declarative and imperative WebMCP tools, and Chrome DevTools’ Application → WebMCP panel for inspecting and calling tools, reviewing their status, and reading logs.
 Links: https://chromeai.asadullahkhalid.com/ | https://github.com/asadkhalid305/chrome-ai | https://slides.asadullahkhalid.com/talks/building-local-first-ai-experiences/index.html#/
+
+**React Day Berlin + AI Coding Summit 2026** (December 2026)
+- December 4, live in Berlin: Skills, MCPs, Subagents, Hooks… Is Your Setup Overengineered?
+- December 7, live online: Deterministic Workflows vs. Autonomous Agents: How Much Autonomy Is Too Much?
+- December 7, prerecorded online talk: Chrome Built-in AI and WebMCP: New Paths for React Apps. The React demos explored browser-managed AI and how websites expose structured actions to agents with WebMCP.
+Links: /contribution/events/react-day-berlin-ai-coding-summit-2026 | https://slides.asadullahkhalid.com/talks/react-day-berlin-chrome-ai-webmcp/index.html#/ | https://gitnation.com/contents/chrome-built-in-ai-and-webmcp-new-paths-for-react-apps
 
 **Hands-on Workshop – Building Multi-Agent Systems with OpenAI Agents SDK** (December 2025)
 Led a 2.5-hour technical workshop for the Code with Ahsan community on designing agent-based architectures where multiple specialized agents collaborate, delegate responsibilities, and interact with external tools.
