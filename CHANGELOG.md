@@ -8,6 +8,19 @@ and this project adheres to
 
 ## [Unreleased]
 
+
+## [1.15.0] - 2026-12-24
+
+### Added
+
+- “Keeping Up With AI: A Guide to Learning and Exploring in 2027,” a personal
+  reflection with a visual guide to AI concepts and links to related work
+- An illustrated cover and responsive article visuals
+
+### Dependencies
+
+- Updated DOMPurify, Zod, nanoid, and source-map-js
+
 ## [1.14.0] - 2026-12-15
 
 ### Added
