@@ -1,0 +1,160 @@
+---
+title: "Keeping Up With AI: A Guide to Learning and Exploring in 2027"
+description: "A personal reflection on learning AI through projects and teaching, finding a sustainable pace, and choosing what to explore next."
+date: "December 2026"
+image:
+  src: "/images/keeping-up-with-ai-2027.webp"
+  alt: "An illustration of a person at a desk contemplating connected ideas and a winding path"
+---
+
+If you feel like you missed a lot of what happened with AI agents in 2026, it can be hard to know where to start. And if you have been keeping up, you might still be wondering what is worth focusing on in 2027.
+
+I want to share what I learned from building projects, explaining these ideas to others, and trying to keep up myself. Along the way, I'll share a list of concepts you can use to check what you already know, as well as a few areas I want to explore next year.
+
+<aside className="not-prose my-10 rounded-2xl border border-sky-200 bg-sky-50 p-6 text-slate-800 dark:border-sky-900 dark:bg-slate-900 dark:text-slate-100" aria-label="Key takeaways">
+  <p className="mb-3 text-xs font-semibold uppercase tracking-widest text-sky-700 dark:text-sky-300">In this reflection</p>
+  <ul className="list-disc space-y-2 pl-5 leading-relaxed">
+    <li>Start with a problem you understand, and choose what you want to learn before deciding how much to build.</li>
+    <li>Sharing what you learn can make difficult ideas clearer for you and others.</li>
+    <li>Leave room for rest and choose a pace you can sustain.</li>
+    <li>Use the concepts at the end as a starting point, not a checklist you have to complete.</li>
+  </ul>
+</aside>
+
+## How I started making sense of AI in 2026
+
+Towards the end of 2025, a colleague and I were talking about how hard it was to keep up with changes in AI and software engineering. There was always another concept or tool to learn about.
+
+I had heard terms like agents and MCP, but **hearing about something and actually using it are different things**. I could follow parts of the conversation, but I didn't yet understand how the pieces worked together. I wanted to try these things and understand them, even though I didn't know exactly where that would lead.
+
+Over the next year, I started building things, talking to people, and sharing what I learned. That helped me understand a lot of what had confused me, but it also showed me that I needed to pay attention to how much time I was spending. I hope sharing what worked for me, and what I would do differently, helps if you are feeling overwhelmed too.
+
+## Start with a problem you understand
+
+For more than two years, I had been managing my finances in spreadsheets. My setup included different accounts, currencies, cash, transfers, and conversions. It worked for me, but finding a particular number meant going back through sheets and filters.
+
+I kept thinking how useful it would be to ask my own data a question in natural language. That became [KeyFinz](/projects/keyfinz), a personal finance project I was building outside work. It gave me a reason to explore AI beyond asking a model for an answer.
+
+I first built a finance application around how I wanted to manage accounts and transactions. Then I explored a chat interface and how to query the database. As I explored further, I started learning about agents, tools, orchestration, and how multiple agents could work together.
+
+In the beginning, the terminology felt like a black box. I would hear a name and wonder if it was something completely new that I had missed. After I spent hours or days exploring and building, some of the concepts started to click. **I began seeing connections between ideas rather than treating every new term as a separate thing I had to learn from scratch.**
+
+I felt that the way some ideas were marketed made everything sound bigger and more unfamiliar than it needed to be. There are real differences between tools and techniques, but **connecting each idea to a problem I was trying to solve made those differences easier for me to understand.**
+
+You don't need to choose finance as your starting point. What helped me was that I already understood the problem. I could focus on what I wanted the technology to do and how the different parts worked together.
+
+<figure className="not-prose my-10 overflow-hidden rounded-2xl border border-slate-200 bg-slate-50 p-6 dark:border-slate-700 dark:bg-slate-900 sm:p-8">
+  <figcaption className="text-xs font-semibold uppercase tracking-widest text-sky-700 dark:text-sky-300">From a familiar problem to exploration</figcaption>
+  <ol className="mt-6 grid gap-3 sm:grid-cols-3">
+    <li className="rounded-xl bg-white p-5 dark:bg-slate-800"><span className="text-xs font-semibold text-sky-700 dark:text-sky-300">01 · THE PROBLEM</span><p className="mt-2 font-semibold text-slate-900 dark:text-white">Finance in spreadsheets</p><p className="mt-2 text-sm leading-relaxed text-slate-600 dark:text-slate-300">Accounts, currencies and transactions I already understood.</p></li>
+    <li className="rounded-xl bg-white p-5 dark:bg-slate-800"><span className="text-xs font-semibold text-sky-700 dark:text-sky-300">02 · THE PROJECT</span><p className="mt-2 font-semibold text-slate-900 dark:text-white">Building KeyFinz</p><p className="mt-2 text-sm leading-relaxed text-slate-600 dark:text-slate-300">A finance app and a way to ask questions about my data.</p></li>
+    <li className="rounded-xl bg-white p-5 dark:bg-slate-800"><span className="text-xs font-semibold text-sky-700 dark:text-sky-300">03 · THE LEARNING</span><p className="mt-2 font-semibold text-slate-900 dark:text-white">Exploring AI</p><p className="mt-2 text-sm leading-relaxed text-slate-600 dark:text-slate-300">Tools, orchestration and how agents could work together.</p></li>
+  </ol>
+</figure>
+
+## Decide what you want to learn before deciding what to build
+
+KeyFinz taught me a lot, but it also showed me how easily an experiment can grow.
+
+**I had two goals at once: replace my spreadsheets with an application that worked for my needs, and learn how conversational AI could work with my data.** I built a full finance interface and then a detailed chatbot interface. I spent weeks, possibly a month, on parts of that work. As I changed the backend, I needed to make frontend changes too.
+
+In hindsight, if my only goal had been to learn how the assistant worked, a terminal interface and dummy data could have been enough to start. I could have focused on the AI workflow before deciding whether I needed all the other product features.
+
+AI made it easier to try another feature, and I also wanted the application to feel complete. Building the product was useful too, but I wasn't always separating that work from the concept I wanted to learn.
+
+<aside className="not-prose my-10 rounded-r-2xl border-l-4 border-sky-600 bg-sky-50 dark:border-sky-400 dark:bg-slate-900 px-6 py-6" aria-label="A lesson from building">
+  <p className="mb-3 text-xs font-semibold uppercase tracking-widest text-slate-600 dark:text-slate-300">A lesson from building</p>
+  <p className="text-base leading-relaxed text-slate-800 dark:text-slate-100">Now I try to decide what I want to learn first. Once I have learned it, I can decide whether to continue and polish the project or stop and try something else. Not every experiment needs to become a complete application.</p>
+</aside>
+
+The [Chrome AI and WebMCP Playground](/projects/chrome-ai-webmcp-playground) was a more focused example. WebMCP lets websites expose structured tools that browser agents can use. I built the playground to learn about the APIs, teach them in talks, and let people inspect the code afterwards. It had separate demonstrations for the APIs, setup and usage information, and WebMCP examples. **I stopped when I had enough to learn from and use in the talk.** Later, I added practical examples to help the audience understand, but I knew why I was adding them.
+
+A larger project may be right when the product itself is your goal. For learning one concept, it can help to ask what you can leave out until you know you need it.
+
+## Share what you are learning
+
+Sharing what you learn can help other people, but it can also help you understand a topic better yourself. **When you try to explain an idea, you start to notice which parts make sense to you and which parts you need to explore more.**
+
+You don't need to wait until you know everything about a subject. Look at a project you have worked on and **pick one concept that was difficult to understand or useful to you.** You can explain the problem, how you approached it, and what you learned. That could be a conversation with a colleague, a talk, or a hands-on workshop.
+
+For me, building KeyFinz gave me a way to explore how multiple AI agents could work together. I used that experience to put together a talk about multi-agent systems, which I shared at the [Berlin AI Builders meetup](/contribution/events/berlin-ai-builders-meetup) and with colleagues at work.
+
+Later, I led a hands-on [Google Antigravity workshop](/contribution/events/google-antigravity-cli-workshop) with GDG Berlin, connected to WeAreDevelopers. For my Chrome AI talks, including my [Code with Ahsan session](/contribution/events/chrome-built-in-ai-code-with-ahsan), I built the [Chrome AI and WebMCP Playground](/projects/chrome-ai-webmcp-playground) so people could see the examples and explore the code themselves. In each case, I wanted to explain the ideas in a way I wish someone had explained them to me before I started.
+
+It was reassuring to hear from people with technical and nontechnical backgrounds that a session helped them understand something they had found confusing. I also saw colleagues gain confidence after conversations and sessions and go on to do impressive AI work. I can't measure how much of that came from any one conversation, but seeing what people went on to explore made sharing feel worthwhile.
+
+## Make it easier to get started
+
+If you are feeling overwhelmed, one place to start is a rough map of the concepts you keep hearing about. Group ideas that seem connected, write down what you already understand, and mark the gaps you want to explore. A timeline may help you see how some ideas relate, although I would treat an AI-generated map as a starting point for research, not a complete or definitive explanation.
+
+You can use AI to brainstorm ways to learn a concept too. Then **choose a small project with a clear goal.** It doesn't need a polished interface or every feature you can imagine. A clear goal makes it easier to see what the experiment has taught you.
+
+This is the approach I am moving towards because I know how easily I can get caught up in making a project complete. Keeping projects smaller and separate can help me manage context and avoid turning every learning exercise into a long product build.
+
+I also want to stay aware of new developments from sources I trust. For me, the challenge is keeping that awareness alongside time spent practicing the basics, without feeling I need to chase everything at once.
+
+## Make the pace sustainable
+
+There is another part of my year I want to share here. Alongside my 9-to-5 work, I often spent another four to six hours a day learning and building, though not every day followed that schedule. I attended German classes twice a week and used the journey to class to work on homework or projects. I also used Linear and remote Codex sessions on my phone to keep an eye on project work, then reviewed changes on my laptop.
+
+**By the second quarter, that pace had started to burn me out.** In the third quarter, I shut down and stopped learning for a while. Later, I gathered myself and started again, even though there were already more new developments to catch up with.
+
+<aside className="not-prose my-10 rounded-r-2xl border-l-4 border-amber-500 bg-amber-50 dark:border-amber-400 dark:bg-slate-900 px-6 py-6" aria-label="A more sustainable pace">
+  <p className="mb-3 text-xs font-semibold uppercase tracking-widest text-slate-600 dark:text-slate-300">A more sustainable pace</p>
+  <p className="text-base leading-relaxed text-slate-800 dark:text-slate-100">Looking back, I can see that I needed more balance. Learning matters to me, but so do personal time and breaks. I don't need to follow every new tool or learn something every day to keep moving. I want to make room for learning in a way that I can sustain, without feeling guilty when I take time away from it.</p>
+</aside>
+
+## What to take into 2027
+
+Before looking at what comes next, it can help to check what you already know. These are concepts I came across through 2026 that can provide a foundation for understanding new developments in 2027. Use the list to identify what you understand and which gaps are relevant to your work. **The concepts overlap, and you don't need to learn every one of them or follow a particular order.**
+
+<figure className="not-prose my-10 overflow-hidden rounded-2xl border border-slate-200 bg-slate-50 p-6 dark:border-slate-700 dark:bg-slate-900 sm:p-8">
+  <figcaption className="text-xs font-semibold uppercase tracking-widest text-sky-700 dark:text-sky-300">A few ways to group the concepts</figcaption>
+  <div className="mt-6 grid gap-3 sm:grid-cols-2">
+    <div className="rounded-xl bg-white p-5 dark:bg-slate-800"><p className="font-semibold text-slate-900 dark:text-white">Instructions and context</p><p className="mt-2 text-sm leading-relaxed text-slate-600 dark:text-slate-300">System prompts · Context windows · Compaction</p></div>
+    <div className="rounded-xl bg-white p-5 dark:bg-slate-800"><p className="font-semibold text-slate-900 dark:text-white">Actions and coordination</p><p className="mt-2 text-sm leading-relaxed text-slate-600 dark:text-slate-300">Tool calling · Agentic loops · Subagents</p></div>
+    <div className="rounded-xl bg-white p-5 dark:bg-slate-800"><p className="font-semibold text-slate-900 dark:text-white">Information and capabilities</p><p className="mt-2 text-sm leading-relaxed text-slate-600 dark:text-slate-300">RAG · Memory layers · MCP servers</p></div>
+    <div className="rounded-xl bg-white p-5 dark:bg-slate-800"><p className="font-semibold text-slate-900 dark:text-white">Controls and review</p><p className="mt-2 text-sm leading-relaxed text-slate-600 dark:text-slate-300">Guardrails · Sandboxing · Human-in-the-loop</p></div>
+  </div>
+</figure>
+
+<div className="overflow-x-auto">
+  <table>
+    <thead><tr><th scope="col">Concept</th><th scope="col">What it means in practice</th></tr></thead>
+    <tbody>
+      <tr><th scope="row">System prompt</th><td>Instructions that set expectations for how a model should behave in an application.</td></tr>
+      <tr><th scope="row">Context window</th><td>The amount of information a model can consider in a given interaction, including input and output.</td></tr>
+      <tr><th scope="row">Tool calling</th><td>A way for a model to request that an application run a function or use another capability.</td></tr>
+      <tr><th scope="row">Retrieval-augmented generation (RAG)</th><td>Finding relevant information from a source and providing it to a model when generating an answer.</td></tr>
+      <tr><th scope="row">Agentic loop</th><td>A repeated cycle in which an agent considers its task, acts or uses tools, and responds to results.</td></tr>
+      <tr><th scope="row">Goals</th><td>The outcomes an agent or workflow is asked to work towards.</td></tr>
+      <tr><th scope="row">MCP server</th><td>A service that exposes capabilities such as tools, resources, or prompts to compatible clients using the Model Context Protocol.</td></tr>
+      <tr><th scope="row">Agent Skills</th><td>Reusable instructions and supporting resources that an agent can use for a particular kind of task.</td></tr>
+      <tr><th scope="row">Memory layers</th><td>Ways to retain and retrieve information across an interaction or over longer periods, depending on the system.</td></tr>
+      <tr><th scope="row">Human-in-the-loop</th><td>Including people in decisions, reviews, or approvals within a workflow.</td></tr>
+      <tr><th scope="row">Subagents</th><td>Agents given a more specific task as part of work coordinated by another agent or application.</td></tr>
+      <tr><th scope="row">Handoffs</th><td>Transferring a task or interaction from one agent to another.</td></tr>
+      <tr><th scope="row">Guardrails</th><td>Checks or constraints intended to manage particular risks in an agent's inputs, actions, or outputs.</td></tr>
+      <tr><th scope="row">Sandboxing</th><td>Running code or actions in an isolated environment with limited access.</td></tr>
+      <tr><th scope="row">Context rot</th><td>A commonly used term for declining effectiveness when relevant information gets lost among too much or distracting context.</td></tr>
+      <tr><th scope="row">Compaction</th><td>Reducing earlier context, often through summarization, so an interaction can continue within available limits.</td></tr>
+      <tr><th scope="row">Agent harness</th><td>The surrounding software that gives an agent its instructions, tools, execution environment, and controls.</td></tr>
+      <tr><th scope="row">A2A Protocol</th><td>A protocol for communication and task coordination between agents, potentially across different systems.</td></tr>
+      <tr><th scope="row">Trajectory evaluations</th><td>Assessments that examine the steps an agent took, rather than only its final answer.</td></tr>
+      <tr><th scope="row">Prompt injection</th><td>An attempt to influence an AI system through untrusted content that contains misleading instructions.</td></tr>
+      <tr><th scope="row">Progressive disclosure</th><td>Providing more detailed information when it becomes relevant instead of putting everything into context at once.</td></tr>
+    </tbody>
+  </table>
+</div>
+
+You might start with context and tool calling if you are building an assistant, or look at guardrails and evaluations if you are assessing an existing workflow. Someone working on a website might be more interested in Chrome AI or WebMCP. **Start with the problem in front of you and add concepts as they become useful.**
+
+In 2027, I want to keep building and sharing at a steadier pace while exploring:
+
+- How files and folders can organize an agent’s workflow, context, and state as an alternative to more complex multi-agent orchestration.
+- Where scripts can handle predictable tasks instead of leaving every step to an agent.
+- How software factories, workflows that bring people, AI agents, and tools together to build software, can support more than one person working together.
+- How companies can bring AI resources together so people can find and use them.
+- More practical, mature use cases for Chrome AI APIs and WebMCP, beyond introductory demonstrations.
+
+If you are finding it difficult to keep up too, perhaps we can give ourselves room to choose one thing, try it, and learn at a pace we can sustain.
