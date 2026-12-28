@@ -8,6 +8,16 @@ and this project adheres to
 
 ## [Unreleased]
 
+## [1.15.1] - 2026-12-28
+
+### Changed
+
+- Credited Code with Ahsan as the source for the AI concepts list in the 2027 learning guide
+
+### Dependencies
+
+- Updated parse5 to 8.1.1 and semver to 7.8.6
+
 
 ## [1.15.0] - 2026-12-24
 
